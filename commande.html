@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bon de commande • SimpliBuy</title>
+  <meta name="description" content="Simulation de bon de commande B2B : récapitulatif d’une demande groupée via SimpliBuy.">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<header class="site-header">
+  <div class="container header-inner">
+    <div class="brand">
+      <img src="assets/simplibuy_logo_hd.png" alt="SimpliBuy" class="brand-logo-img" />
+    </div>
+    <nav class="main-nav">
+      <a href="index.html" class="nav-link">Accueil</a>
+      <a href="process.html" class="nav-link">Fonctionnement</a>
+      <a href="fournisseurs.html" class="nav-link">Secteurs & Fournisseurs</a>
+      <a href="about.html" class="nav-link">Qui sommes-nous</a>
+      <a href="contact.html" class="nav-link">Contact</a>
+      <a href="auth.html" class="nav-link nav-auth" id="nav-auth-link">Connexion</a>
+      <a href="contact.html#devis" class="nav-link nav-cta">Devis gratuit</a>
+    </nav>
+  </div>
+</header>
+<main class="site-main">
+  <section class="section">
+    <div class="container section-head">
+      <h1 class="section-title">Bon de commande simulé</h1>
+      <p class="section-desc">
+        Visualisez le récapitulatif de votre demande groupée avant validation : fournisseur, produits, quantités, prix et statut.
+      </p>
+    </div>
+
+    <div class="container">
+      <div id="sb-order-empty" class="order-empty">
+        <h2>Aucune demande en cours</h2>
+        <p>
+          Depuis la page “Secteurs & Fournisseurs”, ajoutez des lignes à votre demande en cliquant sur
+          <strong>“Ajouter à ma demande”</strong> sur un fournisseur ou un produit.
+        </p>
+      </div>
+
+      <div id="sb-order-box" class="order-box" style="display:none;">
+        <header class="order-header">
+          <div>
+            <div class="order-title">Bon de commande SimpliBuy</div>
+            <div class="order-sub" id="sb-order-company"></div>
+          </div>
+          <div class="order-meta">
+            <div id="sb-order-number"></div>
+            <div id="sb-order-status"></div>
+          </div>
+        </header>
+
+        <section class="order-section">
+          <h2>Fournisseur & contact</h2>
+          <div class="order-supplier-grid">
+            <div>
+              <div class="order-label">Fournisseur</div>
+              <div class="order-value" id="sb-order-supplier-name"></div>
+            </div>
+            <div>
+              <div class="order-label">Secteur</div>
+              <div class="order-value" id="sb-order-supplier-sector"></div>
+            </div>
+            <div>
+              <div class="order-label">Zone</div>
+              <div class="order-value" id="sb-order-supplier-zone"></div>
+            </div>
+          </div>
+        </section>
+
+        <section class="order-section">
+          <h2>Détail de la demande</h2>
+          <div class="order-lines">
+            <table class="order-table">
+              <thead>
+                <tr>
+                  <th>Produit / Besoin</th>
+                  <th>Quantité</th>
+                  <th>PU estimatif</th>
+                  <th>Total HT</th>
+                </tr>
+              </thead>
+              <tbody id="sb-order-lines">
+              </tbody>
+            </table>
+          </div>
+
+          <div class="order-summary">
+            <div>
+              <div class="order-label">Total HT</div>
+              <div class="order-value" id="sb-order-total-ht"></div>
+            </div>
+            <div>
+              <div class="order-label">TVA (20 %)</div>
+              <div class="order-value" id="sb-order-total-vat"></div>
+            </div>
+            <div>
+              <div class="order-label">Total TTC</div>
+              <div class="order-value" id="sb-order-total-ttc"></div>
+            </div>
+          </div>
+        </section>
+
+        <section class="order-section">
+          <h2>Validation & suivi</h2>
+          <p class="order-text">
+            Dans ce prototype, la validation et le suivi sont simulés côté navigateur. En production, ils seraient pilotés par l’équipe
+            achat SimpliBuy et les fournisseurs via un back-office.
+          </p>
+          <div class="order-actions">
+            <button type="button" class="btn-primary" id="sb-order-print">Imprimer / exporter en PDF</button>
+            <button type="button" class="btn-secondary" id="sb-order-advance">Simuler l’avancement du statut</button>
+          </div>
+        </section>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-top">
+      <div class="footer-brand-block">
+        <img src="assets/simplibuy_logo_hd.png" alt="SimpliBuy" class="footer-logo-img" />
+        <div class="footer-brand-text">
+          <div class="footer-brand-title">SimpliBuy • Centrale d'achats PME</div>
+          <div class="footer-brand-sub">
+            Vous nous décrivez le besoin. Nous trouvons, négocions, livrons.<br>
+            Une seule facture claire à la fin.
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-links">
+        <div class="footer-col">
+          <div class="footer-col-title">Navigation</div>
+          <a href="index.html">Accueil</a>
+          <a href="process.html">Fonctionnement</a>
+          <a href="fournisseurs.html">Secteurs & Fournisseurs</a>
+          <a href="about.html">Qui sommes-nous</a>
+          <a href="contact.html#devis">Devis</a>
+        </div>
+
+        <div class="footer-col">
+          <div class="footer-col-title">Support</div>
+          <a href="contact.html">Contact</a>
+          <a href="contact.html#devis">Demande urgente</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="foot-legal-links">
+        <a href="mentions.html">Mentions légales</a>
+        <a href="confidentialite.html">Confidentialité</a>
+        <a href="cgv.html">CGV</a>
+      </div>
+      <div class="foot-secure">
+        Données traitées en UE • Paiement sécurisé • Traçabilité fournisseurs
+      </div>
+    </div>
+
+    <div class="foot-copy" style="margin-top:1rem;font-size:.7rem;color:var(--text-dim);text-align:center;">
+      © 2025 SimpliBuy. Tous droits réservés.
+    </div>
+  </div>
+</footer>
+<script src="data.js"></script>
+<script src="data.js"></script>\n<script src="script.js"></script>
+</body>
+</html>
+
+</body>
+</html>

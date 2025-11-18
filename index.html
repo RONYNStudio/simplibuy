@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SimpliBuy • Centrale d'achats pour PME</title>
+  <meta name="description" content="Service achat externalisé pour PME : sourcing fournisseurs, négociation, suivi livraison, facture unique. Vous gagnez du temps, vous baissez vos coûts.">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<header class="site-header">
+  <div class="container header-inner">
+    <div class="brand">
+      <img src="assets/simplibuy_logo_hd.png" alt="SimpliBuy" class="brand-logo-img" />
+    </div>
+    <nav class="main-nav">
+      <a href="index.html" class="nav-link">Accueil</a>
+      <a href="process.html" class="nav-link">Fonctionnement</a>
+      <a href="fournisseurs.html" class="nav-link">Secteurs & Fournisseurs</a>
+      <a href="about.html" class="nav-link">Qui sommes-nous</a>
+      <a href="contact.html" class="nav-link">Contact</a>
+      <a href="auth.html" class="nav-link nav-auth" id="nav-auth-link">Connexion</a>
+      <a href="contact.html#devis" class="nav-link nav-cta">Devis gratuit</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero-home">
+  <div class="container hero-layout">
+    <div>
+      <div class="hero-eyebrow">Achats pros centralisés • Sans embauche</div>
+      <h1 class="hero-title reveal">
+        Votre service achat<br>sans recruter quelqu’un.
+      </h1>
+      <p class="hero-desc reveal">
+        Vous nous dites quoi acheter. On trouve, on négocie, on sécurise la livraison
+        et on vous livre une seule facture claire.
+      </p>
+
+      <div class="hero-cta-row reveal">
+        <a class="btn-primary" href="contact.html#devis">Demander un devis gratuit</a>
+        <a class="btn-secondary" href="process.html">Voir le fonctionnement</a>
+      </div>
+
+      <div class="hero-search reveal">
+        <div class="hero-search-label">Recherche express</div>
+        <div class="hero-search-row">
+          <div class="hero-search-input-wrap">
+            <span>🔎</span>
+            <input
+              id="hero-search-input"
+              class="hero-search-input"
+              type="text"
+              placeholder="Ex : cartons double cannelure, gants nitrile, pièces usinées…"
+            >
+          </div>
+          <a href="fournisseurs.html" id="hero-search-submit" class="btn-primary glow" style="white-space:nowrap;">
+            Trouver un fournisseur
+          </a>
+        </div>
+        <small>Astuce : tapez votre besoin puis cliquez. On vous amène directement vers nos secteurs et fournisseurs partenaires.</small>
+      </div>
+
+
+      <div class="hero-trust reveal">
+        <span style="font-weight:500;color:var(--text-main)">Déjà sollicité par :</span>
+        <img src="assets/logiflex.svg" alt="LogiFlex Supply">
+        <img src="assets/metalforge.svg" alt="MetalForge Industrie">
+        <img src="assets/cleansafe.svg" alt="CleanSafe Pro">
+      </div>
+    </div>
+
+    <aside class="hero-stats-card reveal">
+      <div class="stats-list">
+        <div class="stat-block">
+          <div class="stat-label">Économie moyenne</div>
+          <div class="stat-value">-12 %</div>
+          <div class="stat-sub">sur les consommables logistiques et EPI (données 2025 Hauts-de-France / IDF)</div>
+        </div>
+
+        <div class="stat-block">
+          <div class="stat-label">Remplacement fournisseur</div>
+          <div class="stat-value">72 h</div>
+          <div class="stat-sub">pour trouver une alternative fiable quand votre fournisseur habituel ne suit plus</div>
+        </div>
+
+        <div class="stat-block">
+          <div class="stat-label">Administratif</div>
+          <div class="stat-value">1 seule facture</div>
+          <div class="stat-sub">même si 3 fournisseurs différents ont livré</div>
+        </div>
+      </div>
+
+      <div class="stat-note">
+        Objectif : pas d’arrêt machine, pas de perte de marge, pas de temps perdu au téléphone.
+      </div>
+    </aside>
+  </div>
+</section>
+
+<section class="hero-home">
+  <div class="container hero-layout">
+    <div class="hero-image-wrapper reveal">
+      <img class="hero-image" src="https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&fit=crop&w=1200&q=80" alt="Zone logistique et palettes prêtes à partir" />
+    </div>
+
+    <div class="hero-image-wrapper reveal">
+      <img class="hero-image" src="https://images.unsplash.com/photo-1581090700227-1e37b04b1b16?auto=format&fit=crop&w=1200&q=80" alt="Atelier industriel en production" />
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container section-head reveal">
+    <h2 class="section-title">Ce qu’on gère pour vous</h2>
+    <p class="section-desc">On agit comme votre acheteur dédié. Vous restez décisionnaire final.</p>
+  </div>
+
+  <div class="container features-grid">
+    <div class="feature-card reveal">
+      <img class="feature-photo" src="https://images.unsplash.com/photo-1605902711622-cfb43c4437d1?auto=format&fit=crop&w=1200&q=80" alt="Cartons, palettes, logistique">
+      <div class="feature-icon">📦</div>
+      <div class="feature-title">Emballage & logistique</div>
+      <div class="feature-text">
+        Palettes Europe, caisses double cannelure, housses palettes, film étirable résistant. Livraison 48–72h Nord / IDF.
+      </div>
+    </div>
+
+    <div class="feature-card reveal">
+      <img class="feature-photo" src="https://images.unsplash.com/photo-1581090464777-1c34d8fb8bcd?auto=format&fit=crop&w=1200&q=80" alt="Pièces métalliques usinées">
+      <div class="feature-icon">🛠️</div>
+      <div class="feature-title">Pièces industrielles & usinage</div>
+      <div class="feature-text">
+        Pièces acier / alu sur plan. CNC. Traitement anti-corrosion. Re-fabrication de pièces arrêtées par le fournisseur d’origine.
+      </div>
+    </div>
+
+    <div class="feature-card reveal">
+      <img class="feature-photo" src="https://images.unsplash.com/photo-1581091215367-9ca4cb9fe91c?auto=format&fit=crop&w=1200&q=80" alt="Équipement de protection individuelle">
+      <div class="feature-icon">🧤</div>
+      <div class="feature-title">Hygiène & EPI</div>
+      <div class="feature-text">
+        Gants nitrile haute résistance coupure C, dégraissants atelier, protections respiratoires à traçabilité CE.
+      </div>
+    </div>
+
+    <div class="feature-card reveal">
+      <img class="feature-photo" src="https://images.unsplash.com/photo-1604908812204-0e1a962f8d1b?auto=format&fit=crop&w=1200&q=80" alt="Consommables restauration pro">
+      <div class="feature-icon">🍽️</div>
+      <div class="feature-title">Restauration pro / CHR</div>
+      <div class="feature-text">
+        Boîtes repas scellables, consommables cuisine pro, emballages contact alimentaire pour restauration rapide et traiteur.
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="testimonials-wrapper">
+  <div class="container testimonials-inner">
+    <div class="section-head" style="margin-bottom:1rem;">
+      <h2 class="section-title">Ils nous utilisent déjà</h2>
+      <p class="section-desc">Retours réels de responsables logistiques, de production et de restauration pro B2B.</p>
+    </div>
+
+    <div id="testi-viewport" class="testi-viewport">
+      <!-- JS injecte ici un avis différent toutes les 5s -->
+    </div>
+
+    <div style="font-size:.7rem;color:var(--text-dim);line-height:1.4;margin-top:1rem;">
+      Témoignages B2B collectés auprès de clients pilotes et fournisseurs partenaires durant 2025.
+    </div>
+  </div>
+</section>
+
+<section class="section" style="background-color:var(--bg-section-alt);border-top:1px solid var(--border-card);border-bottom:1px solid var(--border-card)">
+  <div class="container section-head reveal">
+    <h2 class="section-title">Pourquoi passer par nous</h2>
+    <p class="section-desc">
+      Objectif : arrêter l’incendie avant qu’il démarre. Pas de rupture critique, pas de retard, pas d’arrêt machine.
+    </p>
+  </div>
+
+  <div class="container features-grid">
+    <div class="feature-card reveal">
+      <div class="feature-icon">🤝</div>
+      <div class="feature-title">Négociation tarifaire</div>
+      <div class="feature-text">
+        On regroupe le volume de plusieurs PME. Vous profitez de prix de groupe sans changer votre structure.
+      </div>
+    </div>
+
+    <div class="feature-card reveal">
+      <div class="feature-icon">📞</div>
+      <div class="feature-title">Un seul interlocuteur</div>
+      <div class="feature-text">
+        Vous avez un contact direct. On gère les litiges transport, les avoirs, les relances.
+      </div>
+    </div>
+
+    <div class="feature-card reveal">
+      <div class="feature-icon">⏱️</div>
+      <div class="feature-title">Réactivité</div>
+      <div class="feature-text">
+        Besoin urgent ? On lance le sourcing immédiatement, pas “on revient vers vous sous 10 jours”.
+      </div>
+    </div>
+
+    <div class="feature-card reveal">
+      <div class="feature-icon">🧾</div>
+      <div class="feature-title">Facture unique</div>
+      <div class="feature-text">
+        Même si trois fournisseurs différents ont livré, vous traitez une seule facture en comptabilité.
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container section-head reveal">
+    <h2 class="section-title">Comment ça se passe concrètement</h2>
+    <p class="section-desc">Process clair, zéro engagement tant que vous n’avez pas validé le devis.</p>
+  </div>
+
+  <div class="container steps-grid">
+    <div class="step-card reveal">
+      <div class="step-number">1</div>
+      <div>
+        <div class="step-title">Vous nous décrivez le besoin</div>
+        <div class="step-text">“500 caisses carton 60×40×40 livrées à Amiens avant vendredi”. Simple, direct.</div>
+      </div>
+    </div>
+
+    <div class="step-card reveal">
+      <div class="step-number">2</div>
+      <div>
+        <div class="step-title">On consulte nos fournisseurs validés</div>
+        <div class="step-text">Qualité, disponibilité, délai. On écarte les profils qui livrent en retard.</div>
+      </div>
+    </div>
+
+    <div class="step-card reveal">
+      <div class="step-number">3</div>
+      <div>
+        <div class="step-title">On négocie le prix final</div>
+        <div class="step-text">Effet volume multi-clients PME = prix que vous n’auriez pas seul.</div>
+      </div>
+    </div>
+
+    <div class="step-card reveal">
+      <div class="step-number">4</div>
+      <div>
+        <div class="step-title">Vous recevez le devis livré</div>
+        <div class="step-text">Clair, daté, délai annoncé. Tant que vous n’avez pas dit “OK”, rien ne part.</div>
+      </div>
+    </div>
+
+    <div class="step-card reveal">
+      <div class="step-number">5</div>
+      <div>
+        <div class="step-title">Livraison & suivi</div>
+        <div class="step-text">On suit la réception marchandise et gère les litiges transport.</div>
+      </div>
+    </div>
+
+    <div class="step-card reveal">
+      <div class="step-number">6</div>
+      <div>
+        <div class="step-title">Facture unique</div>
+        <div class="step-text">Prête pour votre compta. Pas besoin d’ouvrir 4 fournisseurs dans l’ERP.</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="container text-center mt-4 reveal">
+    <a class="btn-primary big" href="contact.html#devis">Je veux tester une demande</a>
+    <div style="font-size:.75rem;line-height:1.4;color:var(--text-dim);margin-top:.5rem;">
+      Sans abonnement. Sans engagement. Réponse humaine sous 24h ouvrées.
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-top">
+      <div class="footer-brand-block">
+        <img src="assets/simplibuy_logo_hd.png" alt="SimpliBuy" class="footer-logo-img" />
+        <div class="footer-brand-text">
+          <div class="footer-brand-title">SimpliBuy • Centrale d'achats PME</div>
+          <div class="footer-brand-sub">
+            Vous nous décrivez le besoin. Nous trouvons, négocions, livrons.<br>
+            Une seule facture claire à la fin.
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-links">
+        <div class="footer-col">
+          <div class="footer-col-title">Navigation</div>
+          <a href="index.html">Accueil</a>
+          <a href="process.html">Fonctionnement</a>
+          <a href="fournisseurs.html">Secteurs & Fournisseurs</a>
+          <a href="about.html">Qui sommes-nous</a>
+          <a href="contact.html#devis">Devis</a>
+        </div>
+
+        <div class="footer-col">
+          <div class="footer-col-title">Support</div>
+          <a href="contact.html">Contact</a>
+          <a href="contact.html#devis">Demande urgente</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="foot-legal-links">
+        <a href="mentions.html">Mentions légales</a>
+        <a href="confidentialite.html">Confidentialité</a>
+        <a href="cgv.html">CGV</a>
+      </div>
+      <div class="foot-secure">
+        Données traitées en UE • Paiement sécurisé • Traçabilité fournisseurs
+      </div>
+    </div>
+
+    <div class="foot-copy" style="margin-top:1rem;font-size:.7rem;color:var(--text-dim);text-align:center;">
+      © 2025 SimpliBuy. Tous droits réservés.
+    </div>
+  </div>
+</footer>
+<script src="data.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

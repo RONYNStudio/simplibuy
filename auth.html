@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Espace client • SimpliBuy</title>
+  <meta name="description" content="Simulation de portail achats pour PME : création de compte, connexion et suivi des demandes SimpliBuy.">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<header class="site-header">
+  <div class="container header-inner">
+    <div class="brand">
+      <img src="assets/simplibuy_logo_hd.png" alt="SimpliBuy" class="brand-logo-img" />
+    </div>
+    <nav class="main-nav">
+      <a href="index.html" class="nav-link">Accueil</a>
+      <a href="process.html" class="nav-link">Fonctionnement</a>
+      <a href="fournisseurs.html" class="nav-link">Secteurs & Fournisseurs</a>
+      <a href="about.html" class="nav-link">Qui sommes-nous</a>
+      <a href="contact.html" class="nav-link">Contact</a>
+      <a href="auth.html" class="nav-link nav-auth" id="nav-auth-link">Connexion</a>
+      <a href="contact.html#devis" class="nav-link nav-cta">Devis gratuit</a>
+    </nav>
+  </div>
+</header>
+<main class="site-main">
+  <section class="section">
+    <div class="container section-head">
+      <h1 class="section-title">Espace client SimpliBuy</h1>
+      <p class="section-desc">
+        Créez un compte entreprise ou connectez-vous pour simuler votre portail achats :
+        demandes groupées, suivi de commandes et avis fournisseurs.
+      </p>
+    </div>
+
+    <div class="container auth-grid">
+      <div class="auth-card">
+        <h2 class="auth-title">Créer un compte entreprise</h2>
+        <p class="auth-text">
+          Pour les besoins de la SAE, aucune donnée n’est réellement transmise. Tout est stocké localement dans votre navigateur.
+        </p>
+        <form id="sb-signup-form" class="auth-form">
+          <div class="form-field">
+            <label for="signup-company">Entreprise *</label>
+            <input id="signup-company" name="company" type="text" required placeholder="Dupuis Industrie">
+          </div>
+          <div class="form-field">
+            <label for="signup-siren">SIREN *</label>
+            <input id="signup-siren" name="siren" type="text" required placeholder="123 456 789">
+          </div>
+          <div class="form-field">
+            <label for="signup-email">Email pro *</label>
+            <input id="signup-email" name="email" type="email" required placeholder="achat@entreprise.fr">
+          </div>
+          <div class="form-field">
+            <label for="signup-phone">Téléphone</label>
+            <input id="signup-phone" name="phone" type="tel" placeholder="+33 3 20 00 00 00">
+          </div>
+          <div class="form-field">
+            <label for="signup-role">Profil *</label>
+            <select id="signup-role" name="role" required>
+              <option value="">Choisissez un profil</option>
+              <option value="buyer">Acheteur / PME cliente</option>
+              <option value="supplier">Fournisseur</option>
+            </select>
+          </div>
+          <div class="form-field">
+            <label for="signup-password">Mot de passe *</label>
+            <input id="signup-password" name="password" type="password" required minlength="6" placeholder="Au moins 6 caractères">
+          </div>
+          <div class="form-field form-check">
+            <label>
+              <input id="signup-consent" type="checkbox" required>
+              J’accepte le traitement de mes données dans le cadre de la simulation de projet (RGPD).
+            </label>
+          </div>
+          <button type="submit" class="btn-primary w-full">Créer mon compte</button>
+          <div id="signup-status" class="form-status"></div>
+        </form>
+      </div>
+
+      <div class="auth-card">
+        <h2 class="auth-title">Se connecter</h2>
+        <p class="auth-text">
+          Si vous avez déjà créé un compte, connectez-vous pour retrouver vos demandes et vos commandes simulées.
+        </p>
+        <form id="sb-login-form" class="auth-form">
+          <div class="form-field">
+            <label for="login-email">Email pro *</label>
+            <input id="login-email" name="email" type="email" required placeholder="achat@entreprise.fr">
+          </div>
+          <div class="form-field">
+            <label for="login-password">Mot de passe *</label>
+            <input id="login-password" name="password" type="password" required>
+          </div>
+          <button type="submit" class="btn-secondary w-full">Connexion</button>
+          <div id="login-status" class="form-status"></div>
+        </form>
+
+        <div class="auth-hint">
+          Pour la SAE : les comptes sont stockés dans le <strong>localStorage</strong> du navigateur.
+          En production, ils seraient gérés côté serveur (base de données, chiffrement, rôles, etc.).
+        </div>
+
+        <div class="auth-session" id="auth-session-box" style="display:none;">
+          <div class="auth-session-title">Session active</div>
+          <div class="auth-session-body" id="auth-session-body"></div>
+          <button type="button" class="btn-ghost" id="sb-logout-btn">Se déconnecter</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-top">
+      <div class="footer-brand-block">
+        <img src="assets/simplibuy_logo_hd.png" alt="SimpliBuy" class="footer-logo-img" />
+        <div class="footer-brand-text">
+          <div class="footer-brand-title">SimpliBuy • Centrale d'achats PME</div>
+          <div class="footer-brand-sub">
+            Vous nous décrivez le besoin. Nous trouvons, négocions, livrons.<br>
+            Une seule facture claire à la fin.
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-links">
+        <div class="footer-col">
+          <div class="footer-col-title">Navigation</div>
+          <a href="index.html">Accueil</a>
+          <a href="process.html">Fonctionnement</a>
+          <a href="fournisseurs.html">Secteurs & Fournisseurs</a>
+          <a href="about.html">Qui sommes-nous</a>
+          <a href="contact.html#devis">Devis</a>
+        </div>
+
+        <div class="footer-col">
+          <div class="footer-col-title">Support</div>
+          <a href="contact.html">Contact</a>
+          <a href="contact.html#devis">Demande urgente</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="foot-legal-links">
+        <a href="mentions.html">Mentions légales</a>
+        <a href="confidentialite.html">Confidentialité</a>
+        <a href="cgv.html">CGV</a>
+      </div>
+      <div class="foot-secure">
+        Données traitées en UE • Paiement sécurisé • Traçabilité fournisseurs
+      </div>
+    </div>
+
+    <div class="foot-copy" style="margin-top:1rem;font-size:.7rem;color:var(--text-dim);text-align:center;">
+      © 2025 SimpliBuy. Tous droits réservés.
+    </div>
+  </div>
+</footer>
+<script src="data.js"></script>
+<script src="data.js"></script>\n<script src="script.js"></script>
+</body>
+</html>
+
+</body>
+</html>

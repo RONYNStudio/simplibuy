@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact & Devis • SimpliBuy</title>
+  <meta name="description" content="Expliquez votre besoin d'achat. On revient avec un prix négocié et un délai de livraison clair. Réponse humaine sous 24h ouvrées.">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<header class="site-header">
+  <div class="container header-inner">
+    <div class="brand">
+      <img src="assets/simplibuy_logo_hd.png" alt="SimpliBuy" class="brand-logo-img" />
+    </div>
+    <nav class="main-nav">
+      <a href="index.html" class="nav-link">Accueil</a>
+      <a href="process.html" class="nav-link">Fonctionnement</a>
+      <a href="fournisseurs.html" class="nav-link">Secteurs & Fournisseurs</a>
+      <a href="about.html" class="nav-link">Qui sommes-nous</a>
+      <a href="contact.html" class="nav-link">Contact</a>
+      <a href="auth.html" class="nav-link nav-auth" id="nav-auth-link">Connexion</a>
+      <a href="contact.html#devis" class="nav-link nav-cta">Devis gratuit</a>
+    </nav>
+  </div>
+</header>
+
+<section class="section" id="devis">
+  <div class="container section-head reveal">
+    <h1 class="section-title">Demander un devis</h1>
+    <p class="section-desc">
+      Dites-nous ce qu’il vous faut. On revient avec un prix livré + délai annoncé.
+      Sans abonnement. Sans engagement.
+    </p>
+  </div>
+
+  <div class="container contact-wrapper reveal">
+    <form class="contact-form" onsubmit="handleSubmit(event)">
+      <div class="form-field">
+        <label for="company">Entreprise *</label>
+        <input required id="company" name="company" type="text" placeholder="Nom de votre société">
+      </div>
+
+      <div class="form-field">
+        <label for="email">Email pro *</label>
+        <input required id="email" name="email" type="email" placeholder="vous@entreprise.fr">
+      </div>
+
+      <div class="form-field">
+        <label for="phone">Téléphone</label>
+        <input id="phone" name="phone" type="tel" placeholder="+33 ...">
+      </div>
+
+      <div class="form-field">
+        <label for="need">Expliquez le besoin *</label>
+        <textarea required id="need" name="need" rows="5" placeholder="Ex : 500 caisses carton double cannelure 60×40×40 livrées à Amiens avant vendredi prochain."></textarea>
+      </div>
+
+      <button class="btn-primary big w-full" type="submit">Envoyer la demande</button>
+
+      <div class="form-note">
+        Vous ne signez rien ici. On vous envoie simplement notre meilleure proposition négociée.
+      </div>
+
+      <div id="form-status" class="form-status" aria-live="polite"></div>
+    </form>
+
+    <div class="contact-side">
+      <div>
+        <div class="contact-side-block-title">Réponse humaine</div>
+        <div>
+          Une vraie responsable achats vous répond, pas un bot commercial.
+        </div>
+      </div>
+
+      <div>
+        <div class="contact-side-block-title">Confidentialité</div>
+        <div>
+          Vos prix actuels ne sortent pas de chez vous. Jamais partagés avec une autre entreprise.
+        </div>
+      </div>
+
+      <div>
+        <div class="contact-side-block-title">Délai moyen constaté</div>
+        <div>
+          On peut répondre avec une première proposition sous 24h ouvrées dans la plupart des cas.
+        </div>
+      </div>
+
+      <div class="contact-side-block-card">
+        <div class="contact-side-block-title" style="margin-bottom:.25rem;">Protection des données</div>
+        <div style="font-size:.75rem;line-height:1.4;color:var(--text-dim);">
+          Données traitées uniquement en UE.<br />
+          Échanges sécurisés.<br />
+          Aucune revente d’informations.
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-top">
+      <div class="footer-brand-block">
+        <img src="assets/simplibuy_logo_hd.png" alt="SimpliBuy" class="footer-logo-img" />
+        <div class="footer-brand-text">
+          <div class="footer-brand-title">SimpliBuy • Centrale d'achats PME</div>
+          <div class="footer-brand-sub">
+            Vous nous décrivez le besoin. Nous trouvons, négocions, livrons.<br>
+            Une seule facture claire à la fin.
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-links">
+        <div class="footer-col">
+          <div class="footer-col-title">Navigation</div>
+          <a href="index.html">Accueil</a>
+          <a href="process.html">Fonctionnement</a>
+          <a href="fournisseurs.html">Secteurs & Fournisseurs</a>
+          <a href="about.html">Qui sommes-nous</a>
+          <a href="contact.html#devis">Devis</a>
+        </div>
+
+        <div class="footer-col">
+          <div class="footer-col-title">Support</div>
+          <a href="contact.html">Contact</a>
+          <a href="contact.html#devis">Demande urgente</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="foot-legal-links">
+        <a href="mentions.html">Mentions légales</a>
+        <a href="confidentialite.html">Confidentialité</a>
+        <a href="cgv.html">CGV</a>
+      </div>
+      <div class="foot-secure">
+        Données traitées en UE • Paiement sécurisé • Traçabilité fournisseurs
+      </div>
+    </div>
+
+    <div class="foot-copy" style="margin-top:1rem;font-size:.7rem;color:var(--text-dim);text-align:center;">
+      © 2025 SimpliBuy. Tous droits réservés.
+    </div>
+  </div>
+</footer>
+<script src="data.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Secteurs & Fournisseurs • SimpliBuy</title>
+  <meta name="description" content="Nos domaines : logistique, usinage industriel, hygiène & EPI, restauration pro. Fournisseurs vérifiés, délais contrôlés.">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<header class="site-header">
+  <div class="container header-inner">
+    <div class="brand">
+      <img src="assets/simplibuy_logo_hd.png" alt="SimpliBuy" class="brand-logo-img" />
+    </div>
+    <nav class="main-nav">
+      <a href="index.html" class="nav-link">Accueil</a>
+      <a href="process.html" class="nav-link">Fonctionnement</a>
+      <a href="fournisseurs.html" class="nav-link">Secteurs & Fournisseurs</a>
+      <a href="about.html" class="nav-link">Qui sommes-nous</a>
+      <a href="contact.html" class="nav-link">Contact</a>
+      <a href="auth.html" class="nav-link nav-auth" id="nav-auth-link">Connexion</a>
+      <a href="contact.html#devis" class="nav-link nav-cta">Devis gratuit</a>
+    </nav>
+  </div>
+</header>
+
+<section class="section">
+  <div class="container section-head reveal">
+    <h1 class="section-title">Secteurs couverts & fournisseurs partenaires</h1>
+    <p class="section-desc">
+      Chaque fournisseur présenté ci-dessous a été testé en conditions réelles : qualité, délai, tenue du prix,
+      capacité à tenir les volumes annoncés. Pas de vitrine marketing. Du terrain.
+    </p>
+  </div>
+
+  <div class="container suppliers-filters reveal">
+    <div class="suppliers-filters-head">
+      <div class="suppliers-filters-head-title">Trouver le bon fournisseur en 10 secondes</div>
+      <div class="suppliers-filters-head-sub">
+        Filtrez par besoin, secteur ou zone. Le reste, c’est nous qui le gérons.
+      </div>
+    </div>
+    <div class="suppliers-filters-grid">
+      <div class="suppliers-filters-field">
+        <div class="suppliers-filters-label">Besoin</div>
+        <input
+          id="filter-keyword"
+          class="suppliers-filters-input"
+          type="text"
+          placeholder="Ex : cartons, EPI, pièces usinées…"
+        >
+      </div>
+      <div class="suppliers-filters-field">
+        <div class="suppliers-filters-label">Secteur</div>
+        <select id="filter-sector" class="suppliers-filters-select">
+          <option value="">Tous les secteurs</option>
+          <option value="Emballage & logistique">Emballage & logistique</option>
+          <option value="Pièces industrielles & usinage">Pièces industrielles & usinage</option>
+          <option value="Hygiène & EPI">Hygiène & EPI</option>
+          <option value="Restauration pro / CHR">Restauration pro / CHR</option>
+        </select>
+      </div>
+      <div class="suppliers-filters-field">
+        <div class="suppliers-filters-label">Zone</div>
+        <select id="filter-zone" class="suppliers-filters-select">
+          <option value="">Toutes zones</option>
+          <option value="Nord / IDF">Nord / IDF</option>
+          <option value="France entière">France entière</option>
+        </select>
+        <div class="suppliers-filters-hint">
+          Tous nos partenaires sont vérifiés (KYC, conformité, capacité logistique).
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="container suppliers-grid">
+    <div class="supplier-card reveal" data-supplier-id="SUP_LOGIFLEX" data-sector="Emballage & logistique" data-zone="Nord / IDF" data-tags="cartons,palettes,logistique,emballage" data-highlight="true">
+      <img src="assets/logiflex.svg" class="supplier-logo" alt="LogiFlex Supply">
+      <div class="supplier-name">LogiFlex Supply</div>
+      <div class="supplier-cat">Emballage & logistique</div>
+      <div class="supplier-detail">
+        • Caisses double cannelure renforcées<br>
+        • Film étirable palette haute résistance<br>
+        • Palettes Europe EPAL livrées sous 48–72h (Nord / IDF)<br><br>
+        “On prend les urgences au sérieux. Une palette bloquée, c'est une prod qui s'arrête.”
+            <div class="supplier-cta-row">
+        <button type="button" class="btn-secondary supplier-add-btn">Ajouter à ma demande</button>
+        <a href="messagerie.html" class="supplier-link-msg">Ouvrir la messagerie</a>
+      </div>
+    </div>
+
+    <div class="supplier-card reveal" data-supplier-id="SUP_METALFORGE" data-sector="Pièces industrielles & usinage" data-zone="France entière" data-tags="usinage,acier,alu,pièces sur plan">
+      <img src="assets/metalforge.svg" class="supplier-logo" alt="MetalForge">
+      <div class="supplier-name">MetalForge</div>
+      <div class="supplier-cat">Pièces industrielles & usinage</div>
+      <div class="supplier-detail">
+        • CNC acier / alu sur plan<br>
+        • Traitement anti-corrosion<br>
+        • Reproduction de pièces plus fabriquées par le fournisseur d’origine<br><br>
+        “On est notés sur le délai réel, pas sur le délai annoncé.”
+            <div class="supplier-cta-row">
+        <button type="button" class="btn-secondary supplier-add-btn">Ajouter à ma demande</button>
+        <a href="messagerie.html" class="supplier-link-msg">Ouvrir la messagerie</a>
+      </div>
+    </div>
+
+    <div class="supplier-card reveal" data-supplier-id="SUP_CLEANSAFE" data-sector="Hygiène & EPI" data-zone="France entière" data-tags="gants,EPI,hygiène">
+      <img src="assets/cleansafe.svg" class="supplier-logo" alt="CleanSafe Pro">
+      <div class="supplier-name">CleanSafe Pro</div>
+      <div class="supplier-cat">Hygiène & EPI</div>
+      <div class="supplier-detail">
+        • Gants nitrile haute résistance coupure C<br>
+        • Dégraissants industriels atelier<br>
+        • Protections respiratoires traçabilité CE<br><br>
+        “On documente tout parce que l'audit sécurité tombe toujours le jour où il ne faut pas.”
+            <div class="supplier-cta-row">
+        <button type="button" class="btn-secondary supplier-add-btn">Ajouter à ma demande</button>
+        <a href="messagerie.html" class="supplier-link-msg">Ouvrir la messagerie</a>
+      </div>
+    </div>
+
+    <div class="supplier-card reveal" data-supplier-id="SUP_FRESHLINE" data-sector="Restauration pro / CHR" data-zone="Nord / IDF" data-tags="restauration,CHR,emballages alimentaires">
+      <img src="assets/freshline.svg" class="supplier-logo" alt="FreshLine CHR">
+      <div class="supplier-name">FreshLine CHR</div>
+      <div class="supplier-cat">Restauration pro / CHR</div>
+      <div class="supplier-detail">
+        • Boîtes repas scellables contact alimentaire<br>
+        • Consommables cuisine pro<br>
+        • Emballages vente à emporter pour restauration rapide / traiteur<br><br>
+        “Nos clients font du rush midi. Y'a pas le droit à la rupture.”
+      </div>
+    </div>
+  </div>
+
+  <div class="container text-center mt-4 reveal">
+    <a class="btn-primary big" href="contact.html#devis">Vous cherchez autre chose ?</a>
+    <div style="font-size:.75rem;line-height:1.4;color:var(--text-dim);margin-top:.5rem;">
+      Dites-nous ce qu’il vous faut. On va le chercher pour vous.
+          <div class="supplier-cta-row">
+        <button type="button" class="btn-secondary supplier-add-btn">Ajouter à ma demande</button>
+        <a href="messagerie.html" class="supplier-link-msg">Ouvrir la messagerie</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-top">
+      <div class="footer-brand-block">
+        <img src="assets/simplibuy_logo_hd.png" alt="SimpliBuy" class="footer-logo-img" />
+        <div class="footer-brand-text">
+          <div class="footer-brand-title">SimpliBuy • Centrale d'achats PME</div>
+          <div class="footer-brand-sub">
+            Vous nous décrivez le besoin. Nous trouvons, négocions, livrons.<br>
+            Une seule facture claire à la fin.
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-links">
+        <div class="footer-col">
+          <div class="footer-col-title">Navigation</div>
+          <a href="index.html">Accueil</a>
+          <a href="process.html">Fonctionnement</a>
+          <a href="fournisseurs.html">Secteurs & Fournisseurs</a>
+          <a href="about.html">Qui sommes-nous</a>
+          <a href="contact.html#devis">Devis</a>
+        </div>
+
+        <div class="footer-col">
+          <div class="footer-col-title">Support</div>
+          <a href="contact.html">Contact</a>
+          <a href="contact.html#devis">Demande urgente</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="foot-legal-links">
+        <a href="mentions.html">Mentions légales</a>
+        <a href="confidentialite.html">Confidentialité</a>
+        <a href="cgv.html">CGV</a>
+      </div>
+      <div class="foot-secure">
+        Données traitées en UE • Paiement sécurisé • Traçabilité fournisseurs
+      </div>
+    </div>
+
+    <div class="foot-copy" style="margin-top:1rem;font-size:.7rem;color:var(--text-dim);text-align:center;">
+      © 2025 SimpliBuy. Tous droits réservés.
+    </div>
+  </div>
+</footer>
+<script src="data.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
